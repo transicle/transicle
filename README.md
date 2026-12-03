@@ -53,7 +53,6 @@
 My most notable (maintained) projects include:
 - 88x31: https://github.com/transicle/88x31/ - Automatically updated 88x31 sticker repository, holding 86,000+ unique stickers!
 - ADAN: https://adan.sh/ - AOT compiled PL that will inevitably replace all of the languages I use 
-- Ascenly-OSS: https://github.com/transicle/ascenly-oss/ - Reverse engineered Edgenuity auto-completion tool for research purposes
 
 Deprecated (but notable) projects:
 - Revision: https://github.com/transicle/revision/ - PoC auto-unblocking ScramJet proxy intended for enrolled devices (like Chromebooks)
